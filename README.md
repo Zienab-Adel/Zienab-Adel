@@ -17,3 +17,10 @@ I owned and engineered the ingestion layer (`ingestion/`) to reliably fetch raw 
 
 ### Links
 * [Project Repository](https://github.com/Zienab-Adel/Automated-Financial-Market-Data-Pipeline)
+
+---
+
+#### 2. [MedPal — Medical Appointment Booking Web App](https://github.com/Zienab-Adel/MedPal)
+A full-stack medical appointment booking web application built as the **DEPI Backend .NET Web Developer** graduation project.
+* **My Role (Patient Module & Team Coordination):** Developed the complete patient module end-to-end and helped coordinate project progress across the team.
+* **Tech Stack:** C#, ASP.NET MVC, Entity Framework (EF Core), SQL Server, HTML, CSS, JavaScript, Git/GitHub.
